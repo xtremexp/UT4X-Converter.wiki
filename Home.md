@@ -7,13 +7,13 @@ It might work from non unreal/ut games (e.g: Deus Ex), but it's not tested and w
 * Windows 7/8/10/11 - 64 Bit Operating System
 * Either UT3 or UT4 Editor
 * One of the following previous UT games (or UDK):
-  * Unreal 1
+  * Unreal 1 with latest patch from [www.oldunreal.com](https://www.oldunreal.com/downloads/)
   * Unreal 2
   * Unreal Tournament
   * Unreal Tournament 2003
   * Unreal Tournament 2004
   * Unreal Tournament 3
-* UModel Unreal Engine package extractor: http://www.gildor.org/en/projects/umodel
+* UModel Unreal Engine package extractor: [www.gildor.org](http://www.gildor.org/en/projects/umodel)
 * Some minimum skills with unreal engine editors
 
 **Note: Since 15/12/2022, Unreal Tournament and the associated editor is no longer available for download.**
