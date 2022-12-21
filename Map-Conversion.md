@@ -10,10 +10,12 @@ Once selected press the Convert button and wait until it ends:<br>
 
 You are now ready for part 2, using UT3 or UT4 editor depending on which output game you want to convert your map.
 
-# Part 2A - UT3 Editor - Import and conversion
-Open UT3 Editor<br>
-Create a new map in additive mode in main menu
+# Part 2A - Import and conversion with UT3 Editor
+This section is for maps that are being converted to UT3.
+* Open UT3 Editor
+* Create a new map in additive mode in main menu
 
 ## Resource import
 ## Mover conversion to staticmeshes
 
+# Part 2B - Import and conversion with UT4 Editor
