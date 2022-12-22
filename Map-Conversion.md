@@ -31,7 +31,7 @@ Open the 'Generic browser' in UT3 editor:<br>
 
 ### Textures import
 Go to import submenu and select all textures UT converter has exported in:<br>
->  C:/[Username]/Documents/UT4X-Converter/Converter/[converted_map_name]/Texture
+>  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Texture
 
 ![image](https://user-images.githubusercontent.com/11919600/208942531-042097de-f129-49b6-b51f-56e3d409cfab.png)<br>
 In the import panel set the package name exactly the same as the map name set in UT-Converter<br>
@@ -41,7 +41,7 @@ Press "OK To All"<br>
 
 ### Sounds import
 Re-open the generic browser and this time import sound files in:<br>
-> C:/[Username]/Documents/UT4X-Converter/Converter/[converted_map_name]/Sound
+> C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Sound
 
 ![image](https://user-images.githubusercontent.com/11919600/208945902-b98ac2a5-a13e-43c9-b6cb-9afb647e7d7e.png)<br>
 In import options, set package name exactly the same as the map name set in UT-Converter<br>
