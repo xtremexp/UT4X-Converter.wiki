@@ -68,7 +68,34 @@ It should be in 'Content/RestrictedAssets/WIP/Maps/WIP/<MapName>'
 <br>
 ![image](https://user-images.githubusercontent.com/11919600/209080302-0f7b90ef-0264-4346-89dc-46bbf5ea23c4.png)<br>
 
+### Import textures
 Click on Import button:<br>
 ![image](https://user-images.githubusercontent.com/11919600/209080688-07ad80fd-ec9a-4c9e-801f-4e9f129803ac.png)<br>
+Select and import all texture files in folder:<br>
+>  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Texture
+
+![image](https://user-images.githubusercontent.com/11919600/209081362-f54e5463-877f-4e49-b912-f99622f5a4f4.png)<br>
+After import is complete, having all the textures selected in content browser, right click and use 'Create Material'<br>
+![image](https://user-images.githubusercontent.com/11919600/209081910-14f86637-fcaf-4726-8e9f-b6a7cd0b4a2e.png)
+
+### Import sounds
+Select and import all sound files in folder:
+>  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Sound
+
+After import, keep the selected sound file in content browser right click and use 'Create Cue':<br>
+![image](https://user-images.githubusercontent.com/11919600/209082721-f86f9007-c033-487f-a16d-9fa17279c0d9.png)<br>
+
+### Import staticmesh
+Select and import all staticmesh files in folder:
+>  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/StaticMesh
+
+Leave the default import options and click on 'Import all':<br>
+![image](https://user-images.githubusercontent.com/11919600/209083236-babde490-d24b-48d3-9ec9-f271f4240995.png)
+
+Save all imported assets:<br>
+![image](https://user-images.githubusercontent.com/11919600/209082949-b0c0e48f-50fc-46a3-9fc3-90beb4a40b46.png)
+
+
+
 
 
