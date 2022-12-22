@@ -16,7 +16,7 @@ It might work from non unreal/ut games (e.g: Deus Ex), but it's not tested and w
 * UModel Unreal Engine package extractor: [www.gildor.org](http://www.gildor.org/en/projects/umodel)
 * Some minimum skills with unreal engine editors
 
-**Note: Since 15/12/2022, Unreal Tournament (2015) and the associated editor are no longer available for download
+**Note: Since 15/12/2022, Unreal Tournament 4(2015) and the associated editor are no longer available for download
 from Epic Games unless you have ever downloaded them prior to this date.**
 
 # Installation and first start
