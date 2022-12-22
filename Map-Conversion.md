@@ -62,7 +62,11 @@ Save map again so textures are compiled. You will now see the original textures:
 ## Mover conversion to staticmeshes
 
 # Part 2B - Import and conversion with UT4 Editor
-Launch UT4 Editor from Epic Games Launcher
+Launch UT4 Editor from Epic Games Launcher<br>
+Create a new empty map:<br>
+![image](https://user-images.githubusercontent.com/11919600/209084028-dd7e1ff9-e9bb-42d5-93c3-841d50273447.png)<br>
+![image](https://user-images.githubusercontent.com/11919600/209084166-498b2dbb-1cab-4673-a097-422d89e2a9bd.png)
+
 In Content Browser open the folder created by UT Converter:<br>
 It should be in 'Content/RestrictedAssets/WIP/Maps/WIP/<MapName>'
 <br>
@@ -79,6 +83,7 @@ After import is complete, having all the textures selected in content browser, r
 ![image](https://user-images.githubusercontent.com/11919600/209081910-14f86637-fcaf-4726-8e9f-b6a7cd0b4a2e.png)
 
 ### Import sounds
+Click again on 'Import' button<br>
 Select and import all sound files in folder:
 >  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Sound
 
@@ -86,6 +91,7 @@ After import, keep the selected sound file in content browser right click and us
 ![image](https://user-images.githubusercontent.com/11919600/209082721-f86f9007-c033-487f-a16d-9fa17279c0d9.png)<br>
 
 ### Import staticmesh
+Click again on 'Import' button<br>
 Select and import all staticmesh files in folder:
 >  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/StaticMesh
 
