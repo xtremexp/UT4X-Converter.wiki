@@ -64,11 +64,11 @@ Save map again so textures are compiled. You will now see the original textures:
 # Part 2B - Import and conversion with UT4 Editor
 Launch UT4 Editor from Epic Games Launcher
 In Content Browser open the folder created by UT Converter:<br>
-It should be in:
-> Content/RestrictedAssets/WIP/Maps/WIP/[MapName] 
+It should be in 'Content/RestrictedAssets/WIP/Maps/WIP/<MapName>'
 <br>
-![image](https://user-images.githubusercontent.com/11919600/209080302-0f7b90ef-0264-4346-89dc-46bbf5ea23c4.png)
+![image](https://user-images.githubusercontent.com/11919600/209080302-0f7b90ef-0264-4346-89dc-46bbf5ea23c4.png)<br>
+
 Click on Import button:<br>
-![image](https://user-images.githubusercontent.com/11919600/209080688-07ad80fd-ec9a-4c9e-801f-4e9f129803ac.png)
+![image](https://user-images.githubusercontent.com/11919600/209080688-07ad80fd-ec9a-4c9e-801f-4e9f129803ac.png)<br>
 
 
