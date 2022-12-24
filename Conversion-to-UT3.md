@@ -9,7 +9,7 @@ Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-
 Open the 'Generic browser' in UT3 editor:<br>
 ![image](https://user-images.githubusercontent.com/11919600/208942110-95c55e55-5e1c-4947-8b8d-f1921e1c0081.png)<br>
 
-# Import Textures
+# Import textures
 Go to import submenu and select all textures UT converter has exported in:<br>
 >  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Texture
 
@@ -19,7 +19,7 @@ Check "Create material ?" <br>
 Press "OK To All"<br>
 ![image](https://user-images.githubusercontent.com/11919600/208943609-3d4f5a7f-109b-4089-8f9b-0b992406549f.png)
 
-# Import Sounds
+# Import sounds
 Re-open the generic browser and this time import sound files in:<br>
 > C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Sound
 
