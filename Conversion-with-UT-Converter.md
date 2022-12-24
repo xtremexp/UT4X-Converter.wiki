@@ -4,7 +4,7 @@ are being exported and converted to the right format, the other one being the im
 
 In order to convert maps, you need to :
 * Use UT Converter
-* Import
+* Import resources (level, textures, sounds, staticmeshes, ... ) in UT3/UT4 editor
 
 # Conversion with UT converter
 In file menu, select the input game you want map to be ported from then the output game.
