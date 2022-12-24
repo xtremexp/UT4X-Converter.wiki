@@ -3,14 +3,13 @@ Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-
 
 ***
 
-Launch UT4 Editor from Epic Games Launcher<br>
-Create a new empty map:<br>
+* Launch UT4 Editor from Epic Games Launcher
+* Create a new empty map <br>
 ![image](https://user-images.githubusercontent.com/11919600/209084028-dd7e1ff9-e9bb-42d5-93c3-841d50273447.png)<br>
-![image](https://user-images.githubusercontent.com/11919600/209084166-498b2dbb-1cab-4673-a097-422d89e2a9bd.png)
-
-In Content Browser open the folder created by UT Converter:<br>
+![image](https://user-images.githubusercontent.com/11919600/209084166-498b2dbb-1cab-4673-a097-422d89e2a9bd.png)<br>
+* In Content Browser open the folder created by UT Converter:<br>
 It should be in 'Content/RestrictedAssets/WIP/Maps/WIP/<MapName>'
-<br>
+
 ![image](https://user-images.githubusercontent.com/11919600/209080302-0f7b90ef-0264-4346-89dc-46bbf5ea23c4.png)<br>
 
 # Import textures
