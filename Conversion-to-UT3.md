@@ -1,6 +1,9 @@
 This section is for maps that are being converted to UT3, after using the UT Converter.
 Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-Converter/wiki/Conversion-with-UT-Converter) instructions before reading this section.
 
+> $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning:}$
+**This wiki page is under construction and not yet finished**
+
 ***
 
 * Open UT3 Editor
@@ -43,3 +46,4 @@ Save map again so textures are compiled. You will now see the original textures:
 ![image](https://user-images.githubusercontent.com/11919600/208948345-e66baf61-4ddb-4a4d-bcf6-6305cc283660.png)
 
 # Convert movers to staticmeshes
+WIP
