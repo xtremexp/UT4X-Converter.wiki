@@ -1,6 +1,7 @@
 This section is for maps that are being converted to UT4, after using the UT Converter.
 Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-Converter/wiki/Conversion-with-UT-Converter) instructions before reading this section.
-
+> $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning:}$
+**This wiki page is under construction and not yet finished**
 ***
 
 * Launch UT4 Editor from Epic Games Launcher
