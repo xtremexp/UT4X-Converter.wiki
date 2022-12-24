@@ -36,6 +36,7 @@ Set the umodel path (previously downloaded)<br>
 ![image](https://user-images.githubusercontent.com/11919600/208888676-037bb4e4-3aab-48ef-98b3-2dd975cb249b.png)
 
 You are now ready to port your first map !
+Go to next step : [Conversion-with-UT-Converter](https://github.com/xtremexp/UT4X-Converter/wiki/Conversion-with-UT-Converter)
 
 
 
