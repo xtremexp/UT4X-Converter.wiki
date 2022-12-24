@@ -19,7 +19,7 @@ Check "Create material ?" <br>
 Press "OK To All"<br>
 ![image](https://user-images.githubusercontent.com/11919600/208943609-3d4f5a7f-109b-4089-8f9b-0b992406549f.png)
 
-### Sounds import
+# Import Sounds
 Re-open the generic browser and this time import sound files in:<br>
 > C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Sound
 
