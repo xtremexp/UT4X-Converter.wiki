@@ -1,8 +1,8 @@
 # Description
 UT Converter is a program that helps converting maps from Unreal (Tournament) previous games
 to UT3 (2007) and UT4 (2015).<br>
-
-> $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$
+This program is not affiliated with Epic Games or any of its subsidiaries.
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note:}$
 **Conversion from non unreal/ut games (e.g: Deus Ex) might work, but it's not tested and is not planned to be supported.**
 
 # Requirements
@@ -12,7 +12,8 @@ to UT3 (2007) and UT4 (2015).<br>
 * UModel Unreal Engine package extractor: [www.gildor.org](http://www.gildor.org/en/projects/umodel)
 * Some minimum skills with unreal engine editors
 
-**Note: Since 15/12/2022, Unreal Tournament 4(2015) and the associated editor are no longer available for download
+> $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning:}$
+**Since 15/12/2022, UT4 and the editor are no longer available for download
 from Epic Games unless you have ever downloaded them prior to this date.**
 
 # Installation and first start
