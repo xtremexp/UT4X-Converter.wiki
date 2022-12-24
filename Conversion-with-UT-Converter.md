@@ -1,4 +1,3 @@
-# Introduction
 In order to convert an unreal (tournament) map, 2 steps are needs, one using UT converter where required resources (level, textures, sounds, ...)
 are being exported and converted to the right format, the other one being the import with the UT3/4 editor.
 
@@ -6,7 +5,9 @@ In order to convert maps, you need to :
 * Use UT Converter
 * Import resources (level, textures, sounds, staticmeshes, ... ) converted by UT Converter in UT3/UT4 editor
 
-# Conversion with UT converter
+***
+
+
 In file menu, select the input game you want map to be ported from then the output game.
 E.g for UT99 map port to UT3:<br>
 ![image](https://user-images.githubusercontent.com/11919600/208928228-83574417-a792-4897-8cdc-3760c2295e1e.png)
