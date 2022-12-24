@@ -1,4 +1,5 @@
-This section is for maps that are being converted to UT3, after using the UT Converter
+This section is for maps that are being converted to UT3, after using the UT Converter.
+Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-Converter/wiki/Conversion-with-UT-Converter) instructions before reading this section.
 * Open UT3 Editor
 * Create a new map in additive mode in main menu
 * Save your map with filename exact as the one that was set in UT Converter.<br>
