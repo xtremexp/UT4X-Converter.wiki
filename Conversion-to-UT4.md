@@ -1,3 +1,6 @@
+This section is for maps that are being converted to UT4, after using the UT Converter.
+Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-Converter/wiki/Conversion-with-UT-Converter) instructions before reading this section.
+<br>
 Launch UT4 Editor from Epic Games Launcher<br>
 Create a new empty map:<br>
 ![image](https://user-images.githubusercontent.com/11919600/209084028-dd7e1ff9-e9bb-42d5-93c3-841d50273447.png)<br>
