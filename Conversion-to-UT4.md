@@ -30,7 +30,7 @@ Select and import all sound files in folder:
 After import, keep the selected sound file in content browser right click and use 'Create Cue':<br>
 ![image](https://user-images.githubusercontent.com/11919600/209082721-f86f9007-c033-487f-a16d-9fa17279c0d9.png)<br>
 
-# Import staticmesh
+# Import staticmeshes
 Click again on 'Import' button<br>
 Select and import all staticmesh files in folder:
 >  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/StaticMesh
