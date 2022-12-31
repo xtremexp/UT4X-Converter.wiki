@@ -45,5 +45,45 @@ After import, build the map in main menu:<br>
 Save map again so textures are compiled. You will now see the original textures:<br>
 ![image](https://user-images.githubusercontent.com/11919600/208948345-e66baf61-4ddb-4a4d-bcf6-6305cc283660.png)
 
-# Convert movers to staticmeshes
-WIP
+# Convert movers
+This need several steps: <br>
+* Converting the mover brush to static mesh
+* Adding a colision volume to the static mesh
+* Applying the static mesh to the interpactor (mover actor in ut3)
+* Creating a matinee scene to configure how it moves
+
+## Convert mover brushes to staticmeshes
+Some maps do have movers (like lifts, levers, doors, ...) which in UE1/UE2 are special brushes.<br>
+In UT3, mover brushes no longer exist and have been replaced by interpActors (=moving staticmeshes).<br>
+Program convert them into a generic interpactor with a default mesh and a normal brush.<br>
+You need to :
+* Convert the converted mover brush to staticmesh
+* Apply the staticmesh to the generic mesh of interpactor
+* User matinee scene to configure how it should move
+<br>
+First look for movers that have been converted using the 'find' button, you will see the converted movers come in pairs (interp actor + brush):
+
+![image](https://user-images.githubusercontent.com/11919600/210133357-9c61c32e-ab8e-451e-af21-d386dbee0a0d.png)<br>
+Pair of brush + interpactor created in map :<br>
+![image](https://user-images.githubusercontent.com/11919600/210133619-87028e5c-e01a-41a1-939b-7e7269fd826a.png)<br>
+Right click on the mover brush and select "Convert to Static Mesh":<br>
+![image](https://user-images.githubusercontent.com/11919600/210133748-de9f2c3b-effc-4ab4-a1b7-13bd990a81f7.png)
+Key in the package name whatever you want (preferably the same as you used for importing sounds and textures).<br>
+For name you'd better use a name close to the original one<br>
+![image](https://user-images.githubusercontent.com/11919600/210133806-4e7a56e7-9888-402b-89fd-3985c184161a.png)<br>
+Your staticmesh have now been imported. However by default it has no colision volume. You need to set one, else your player will go
+throught:<br>
+![image](https://user-images.githubusercontent.com/11919600/210133923-5b6a6914-b3d9-48d7-895d-8941763b74a3.png)
+
+## Adding colision volume to staticmesh
+In generic browser, double click on your staticmesh then use the "Colision" menu.<br>
+Depending on the shape, chose the colision volume that would be the best<br>
+![image](https://user-images.githubusercontent.com/11919600/210134032-91d3c662-bf41-44e1-9826-36203f585cf1.png)<br>
+Note: For very complex staticmeshes, unlike in Unreal Editor 4/5 it is not possible to use the whole detailled brush as a colision volume.
+
+## Apply staticmesh to interpactor
+* Select the interpactor (purple shape) and open it's properties
+* Go to staticmesh properties and apply the new mesh shape while the mesh is being selected in generic browser<br>
+![image](https://user-images.githubusercontent.com/11919600/210134279-5ad6c571-fb22-4322-91a0-56e51fc111d5.png)
+
+
