@@ -84,7 +84,7 @@ Note: For very complex staticmeshes, unlike in Unreal Editor 4/5 it is not possi
 After replacing with the right mesh, the interpactor looks much better with the right shape:<br>
 ![image](https://user-images.githubusercontent.com/11919600/210134436-ed4e0d2d-c2c7-484a-9907-df6bd5dc5b3c.png)
 
-## Apply staticmesh to interpactor
+## Configure interpactor movement and trigger
 To be continued ...
 
 
