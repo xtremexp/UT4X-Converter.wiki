@@ -55,7 +55,7 @@ You need to :<br>
 * Apply the static mesh to the interpactor
 * Create a matinee scene to configure how it moves
 
-## Convert mover brushes to staticmeshes
+## Convert to staticmesh
 
 First look for movers that have been converted using the 'find' button, you will see the converted movers come in pairs (interp actor + brush):
 
@@ -71,13 +71,13 @@ Your staticmesh have now been imported. However by default it has no colision vo
 throught:<br>
 ![image](https://user-images.githubusercontent.com/11919600/210133923-5b6a6914-b3d9-48d7-895d-8941763b74a3.png)
 
-## Adding colision volume to staticmesh
+## Add colision volume
 In generic browser, double click on your staticmesh then use the "Colision" menu.<br>
 Depending on the shape, chose the colision volume that would be the best<br>
 ![image](https://user-images.githubusercontent.com/11919600/210134032-91d3c662-bf41-44e1-9826-36203f585cf1.png)<br>
 Note: For very complex staticmeshes, unlike in Unreal Editor 4/5 it is not possible to use the whole detailled brush as a colision volume.
 
-## Apply staticmesh to interpactor
+## Apply it to interpactor
 * Select the interpactor (purple shape) and open it's properties
 * Go to staticmesh properties and apply the new mesh shape while the mesh is being selected in generic browser<br>
 ![image](https://user-images.githubusercontent.com/11919600/210134279-5ad6c571-fb22-4322-91a0-56e51fc111d5.png)<br>
