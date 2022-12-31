@@ -86,6 +86,15 @@ After replacing with the right mesh, the interpactor looks much better with the 
 ![image](https://user-images.githubusercontent.com/11919600/210134436-ed4e0d2d-c2c7-484a-9907-df6bd5dc5b3c.png)
 
 ## Configure interpactor movement and trigger
-To be continued ...
+Now you need to do some change to configure how the interpactor moves and is triggered.<br>
+To do so:<br>
+* Open the UnrealKismet editor
+* Right click in side and add a physics mover event<br>
+![image](https://user-images.githubusercontent.com/11919600/210135192-c1b00617-86ce-4aab-ba82-e1a26dc5df9f.png)<br>
+Assign the event to the interpactor:<br>
+![image](https://user-images.githubusercontent.com/11919600/210135280-6f47edc8-fea8-4830-b48a-a8500f642fa3.png)<br>
+Double click to open the Unreal Matinee editor then right click at bottom left area to add a camera group:<br>
+![image](https://user-images.githubusercontent.com/11919600/210135632-b4bc3344-8e79-4995-b582-54ffbc2f20ae.png)<br>
+
 
 
