@@ -46,21 +46,17 @@ Save map again so textures are compiled. You will now see the original textures:
 ![image](https://user-images.githubusercontent.com/11919600/208948345-e66baf61-4ddb-4a4d-bcf6-6305cc283660.png)
 
 # Convert movers
-This need several steps: <br>
-* Converting the mover brush to static mesh
-* Adding a colision volume to the static mesh
-* Applying the static mesh to the interpactor (mover actor in ut3)
-* Creating a matinee scene to configure how it moves
-
-## Convert mover brushes to staticmeshes
 Some maps do have movers (like lifts, levers, doors, ...) which in UE1/UE2 are special brushes.<br>
 In UT3, mover brushes no longer exist and have been replaced by interpActors (=moving staticmeshes).<br>
 Program convert them into a generic interpactor with a default mesh and a normal brush.<br>
-You need to :
-* Convert the converted mover brush to staticmesh
-* Apply the staticmesh to the generic mesh of interpactor
-* User matinee scene to configure how it should move
-<br>
+You need to :<br>
+* Convert the mover brush to static mesh
+* Add a colision volume to the static mesh
+* Apply the static mesh to the interpactor
+* Create a matinee scene to configure how it moves
+
+## Convert mover brushes to staticmeshes
+
 First look for movers that have been converted using the 'find' button, you will see the converted movers come in pairs (interp actor + brush):
 
 ![image](https://user-images.githubusercontent.com/11919600/210133357-9c61c32e-ab8e-451e-af21-d386dbee0a0d.png)<br>
