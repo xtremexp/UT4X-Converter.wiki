@@ -53,7 +53,7 @@ You need to :<br>
 * Convert the mover brush to static mesh
 * Add a colision volume to the static mesh
 * Apply the static mesh to the interpactor
-* Create a matinee scene to configure how it moves
+* Create a matinee scene to configure how it moves and how it is triggered
 
 ## Convert to staticmesh
 
@@ -75,7 +75,8 @@ throught:<br>
 In generic browser, double click on your staticmesh then use the "Colision" menu.<br>
 Depending on the shape, chose the colision volume that would be the best<br>
 ![image](https://user-images.githubusercontent.com/11919600/210134032-91d3c662-bf41-44e1-9826-36203f585cf1.png)<br>
-Note: For very complex staticmeshes, unlike in Unreal Editor 4/5 it is not possible to use the whole detailled brush as a colision volume.
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note:}$
+For very complex staticmeshes, unlike in Unreal Editor 4/5 it is not possible to use the whole detailled brush as a colision volume.
 
 ## Apply it to interpactor
 * Select the interpactor (purple shape) and open it's properties
