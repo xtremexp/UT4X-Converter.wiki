@@ -80,6 +80,11 @@ Note: For very complex staticmeshes, unlike in Unreal Editor 4/5 it is not possi
 ## Apply staticmesh to interpactor
 * Select the interpactor (purple shape) and open it's properties
 * Go to staticmesh properties and apply the new mesh shape while the mesh is being selected in generic browser<br>
-![image](https://user-images.githubusercontent.com/11919600/210134279-5ad6c571-fb22-4322-91a0-56e51fc111d5.png)
+![image](https://user-images.githubusercontent.com/11919600/210134279-5ad6c571-fb22-4322-91a0-56e51fc111d5.png)<br>
+After replacing with the right mesh, the interpactor looks much better with the right shape:<br>
+![image](https://user-images.githubusercontent.com/11919600/210134436-ed4e0d2d-c2c7-484a-9907-df6bd5dc5b3c.png)
+
+## Apply staticmesh to interpactor
+To be continued ...
 
 
