@@ -94,7 +94,20 @@ To do so:<br>
 Assign the event to the interpactor:<br>
 ![image](https://user-images.githubusercontent.com/11919600/210135280-6f47edc8-fea8-4830-b48a-a8500f642fa3.png)<br>
 Double click to open the Unreal Matinee editor then right click at bottom left area to add a camera group:<br>
+We name it 'CameraGroup'(you can set whatever you want)<br>
 ![image](https://user-images.githubusercontent.com/11919600/210135632-b4bc3344-8e79-4995-b582-54ffbc2f20ae.png)<br>
+Once created you can remove the FOVAngle track:<br>
+![image](https://user-images.githubusercontent.com/11919600/210136918-3990f892-8eb4-4c97-a59d-0bcbace6ac87.png)<br>
+Assign the interpactor to the matinee :<br>
+![image](https://user-images.githubusercontent.com/11919600/210136846-c0c26384-0608-498e-812a-5e7c89e03a90.png)<br>
+Select the movement track then move the slider to the end of track and press 'Enter' to add a second movement key (where interpactor will end its movement):<br>
+![image](https://user-images.githubusercontent.com/11919600/210136648-3596ef69-a23b-4c6a-9363-4577c84e26e3.png)<br>
+Once the second key has been created, while it's still selected in UnrealMatinee (red triangle), move the interpactor to its end position:<br>
+![image](https://user-images.githubusercontent.com/11919600/210136709-28952a5b-2d96-4a2e-958f-7cdd1ce474f7.png)<br>
+You have now a working mover triggered when player walk on it.<br>
+ 
+
+
 
 
 
