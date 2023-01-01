@@ -90,12 +90,12 @@ Now you need to do some change to configure how the interpactor moves and is tri
 Else it will just be like a static brush.<br>
 To do so:<br>
 * Open the UnrealKismet editor
-* Right click in side and add a physics mover event<br>
+* Right click inside and add a physics mover event<br>
 ![image](https://user-images.githubusercontent.com/11919600/210135192-c1b00617-86ce-4aab-ba82-e1a26dc5df9f.png)<br>
-Assign the event to the interpactor:<br>
+Assign the interpactor to the event:<br>
 ![image](https://user-images.githubusercontent.com/11919600/210135280-6f47edc8-fea8-4830-b48a-a8500f642fa3.png)<br>
 Double click to open the Unreal Matinee editor then right click at bottom left area to add a camera group:<br>
-We name it 'CameraGroup'(you can set whatever you want)<br>
+We name it 'CameraGroup'(you can set it to whatever you want)<br>
 ![image](https://user-images.githubusercontent.com/11919600/210135632-b4bc3344-8e79-4995-b582-54ffbc2f20ae.png)<br>
 Once created you can remove the FOVAngle track:<br>
 ![image](https://user-images.githubusercontent.com/11919600/210136918-3990f892-8eb4-4c97-a59d-0bcbace6ac87.png)<br>
@@ -106,7 +106,9 @@ Select the movement track then move the slider to the end of track and press 'En
 Once the second key has been created, while it's still selected in UnrealMatinee (red triangle), move the interpactor to its end position:<br>
 ![image](https://user-images.githubusercontent.com/11919600/210136709-28952a5b-2d96-4a2e-958f-7cdd1ce474f7.png)<br>
 You have now a working mover triggered when player walk on it.<br>
- 
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note:}$
+You need to do this for each mover in map which might take some time.
+Some movers might have the same shape and movement, so it might not necessary to make duplicates staticmeshes or matinee scenes.
 
 
 
