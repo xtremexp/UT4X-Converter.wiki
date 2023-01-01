@@ -87,6 +87,7 @@ After replacing with the right mesh, the interpactor looks much better with the 
 
 ## Configure interpactor movement and trigger
 Now you need to do some change to configure how the interpactor moves and is triggered.<br>
+Else it will just be like a static brush.<br>
 To do so:<br>
 * Open the UnrealKismet editor
 * Right click in side and add a physics mover event<br>
