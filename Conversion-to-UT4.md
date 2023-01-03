@@ -34,8 +34,8 @@ After import, keep the selected sound file in content browser right click and us
 
 # Import staticmeshes
 Click again on 'Import' button<br>
-Select and import all staticmesh files in folder:
->  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/StaticMesh
+Select and import all staticmesh files from folder:
+>  C:/Users/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/StaticMesh
 
 Leave the default import options and click on 'Import all':<br>
 ![image](https://user-images.githubusercontent.com/11919600/209083236-babde490-d24b-48d3-9ec9-f271f4240995.png)
