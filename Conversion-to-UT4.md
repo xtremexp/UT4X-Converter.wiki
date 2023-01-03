@@ -8,12 +8,13 @@ Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-
 * Create a new empty map <br>
 ![image](https://user-images.githubusercontent.com/11919600/209084028-dd7e1ff9-e9bb-42d5-93c3-841d50273447.png)<br>
 ![image](https://user-images.githubusercontent.com/11919600/209084166-498b2dbb-1cab-4673-a097-422d89e2a9bd.png)<br>
+
+
+# Import textures
 * In Content Browser open the folder created by UT Converter:<br>
 It should be in 'Content/RestrictedAssets/WIP/Maps/WIP/<MapName>'
 
 ![image](https://user-images.githubusercontent.com/11919600/209080302-0f7b90ef-0264-4346-89dc-46bbf5ea23c4.png)<br>
-
-# Import textures
 Click on Import button:<br>
 ![image](https://user-images.githubusercontent.com/11919600/209080688-07ad80fd-ec9a-4c9e-801f-4e9f129803ac.png)<br>
 Select and import all texture files in folder:<br>
