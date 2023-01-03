@@ -1,7 +1,3 @@
-This wiki refers to version 1.2.0 of program. It might not be accurate for different versions.
-
-***
-
 
 # Description
 UT Converter is a program that helps converting maps from Unreal (Tournament) previous games
