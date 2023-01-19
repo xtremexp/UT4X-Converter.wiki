@@ -14,7 +14,8 @@ This program is not affiliated with Epic Games or any of its subsidiaries.
 
 > $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning:}$
 **Since 15/12/2022, UT4 and the editor are no longer available for download
-from Epic Games unless you have ever downloaded them prior to this date.**
+from Epic Games unless you have ever downloaded them prior to this date.
+You can however still build the editor via UT4 github at https://github.com/EpicGames/UnrealTournament**
 
 # Installation and first start
 Click on the .exe installer and follow the instructions :<br>
