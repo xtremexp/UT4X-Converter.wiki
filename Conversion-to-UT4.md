@@ -12,7 +12,7 @@ Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-
 
 # Import textures
 * In Content Browser open the folder created by UT Converter:<br>
-It should be in '/Content/Converted/<MapName>'
+It should be in '/Content/Converted/[MapName]' (note: was "/Content/RestrictedAssets/Wip/[MapName]" in some earlier version)
 
 ![image](https://user-images.githubusercontent.com/11919600/209080302-0f7b90ef-0264-4346-89dc-46bbf5ea23c4.png)<br>
 Click on Import button:<br>
