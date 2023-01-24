@@ -15,14 +15,24 @@ Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-
 It should be in '/Content/Converted/[MapName]' (note: was "/Content/RestrictedAssets/Maps/Wip/[MapName]" in some earlier version)
 
 ![image](https://user-images.githubusercontent.com/11919600/209080302-0f7b90ef-0264-4346-89dc-46bbf5ea23c4.png)<br>
+
 Click on Import button:<br>
 ![image](https://user-images.githubusercontent.com/11919600/209080688-07ad80fd-ec9a-4c9e-801f-4e9f129803ac.png)<br>
+
 Select and import all texture files in folder:<br>
 >  C:/[Username]/Documents/UT4X-Converter/Converted/[converted_map_name]/Texture
 
 ![image](https://user-images.githubusercontent.com/11919600/209081362-f54e5463-877f-4e49-b912-f99622f5a4f4.png)<br>
 After import is complete, having all the textures selected in content browser, right click and use 'Create Material'<br>
 ![image](https://user-images.githubusercontent.com/11919600/209081910-14f86637-fcaf-4726-8e9f-b6a7cd0b4a2e.png)
+
+Optional (masked textures):
+
+Sometimes materials textures need to be masked and double-sided (e.g: leaves on a tree).
+To do so open material and set BlendMode=Masked, and Two Sided = True
+
+![image](https://user-images.githubusercontent.com/11919600/214326002-927f2bf9-b63a-468a-8a82-c325d9161368.png)
+
 
 # Import sounds
 Click again on 'Import' button<br>
