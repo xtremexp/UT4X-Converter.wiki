@@ -14,7 +14,7 @@ E.g for UT99 map port to UT3:<br>
 <br>
 Then in conversion settings, select the map you want to convert: <br>
 ![image](https://user-images.githubusercontent.com/11919600/208928862-59460a5f-215f-409e-8f8c-e8090f1c39f9.png)<br>
-Once selected the a new map name is automatically set, it can be changed. You need to remember it for later.<br>
+Once selected the a new map name is automatically set, it can be changed. **You need to remember it for later**.<br>
 ![image](https://user-images.githubusercontent.com/11919600/208940769-6dbe0e48-591e-41b2-bdaf-406ada5af81f.png)
 
 press the Convert button and wait until it ends:<br>
