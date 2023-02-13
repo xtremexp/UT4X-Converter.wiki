@@ -5,6 +5,10 @@ Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-
 **This wiki page is under construction and not yet finished**
 
 ***
+See conversion video tutorial here:
+[UT99 to UT3 - Map conversion tutorial [YouTube]](https://www.youtube.com/watch?v=N8vU_4_BW74&t=0s)
+
+***
 
 * Open UT3 Editor
 * Create a new map in additive mode in main menu
