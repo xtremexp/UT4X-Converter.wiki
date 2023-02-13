@@ -4,6 +4,12 @@ Make sure you have followed the [UT Converter](https://github.com/xtremexp/UT4X-
 **This wiki page is under construction and not yet finished**
 ***
 
+See conversion video tutorial here:
+[UT99 to UT4 - Map conversion tutorial [YouTube]](https://www.youtube.com/watch?v=CizImyjc6xM&t=0s)
+
+***
+
+
 * Launch UT4 Editor from Epic Games Launcher
 * Create a new empty map <br>
 ![image](https://user-images.githubusercontent.com/11919600/209084028-dd7e1ff9-e9bb-42d5-93c3-841d50273447.png)<br>
